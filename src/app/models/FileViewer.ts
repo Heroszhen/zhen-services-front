@@ -15,3 +15,5 @@ export enum FileExtensionEnum {
   TXT = 'txt',
   CSV = 'csv',
 }
+
+export const OFFICE_EXTENSIONS = ['doc', 'docx', 'xls', 'xlsx'];

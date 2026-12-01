@@ -1,6 +1,6 @@
 import { Component, OnInit, HostListener, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
 import { NgxDocViewerModule } from 'ngx-doc-viewer';
-import { MessageEventRequest, FileExtensionEnum } from '../../models/FileViewer';
+import { MessageEventRequest, FileExtensionEnum, OFFICE_EXTENSIONS } from '../../models/FileViewer';
 import { environment } from '../../../environments/environment';
 import { isEmpty, isMobile } from '../../services/util';
 import { PdfViewerComponent } from '../../components/pdf-viewer/pdf-viewer.component';
@@ -20,6 +20,7 @@ export class FileViewerComponent implements OnInit {
   viewerUrl: string | null = null;
   extension: string | null = null;
   FileExtensionEnum = FileExtensionEnum;
+  officeExtensions = OFFICE_EXTENSIONS;
   loading: boolean = true;
   isOnMobile: boolean = isMobile();
 

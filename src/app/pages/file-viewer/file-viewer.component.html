@@ -11,7 +11,7 @@
       }
     }
 
-    @if (extension.includes("doc")) {
+    @if (officeExtensions.includes(extension)) {
       @if (loading === true) {
         <section class="file-wrap">
           <img src="assets/drive_loader.gif" alt="" class="w-[100px] h-auto" />
